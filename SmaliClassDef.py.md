@@ -55,9 +55,9 @@ A helper method that returns true if the given line of smali assembly code is a 
 * **instrument(self)**<br/>
 Iterates over every line of code in every method defined in this smali class.  Every line is subjected to the instrumenter code defined in `Instrumenter.py`  referred to as "instrumentation plugins." These are actually methods defined in the `Instrumenter` class.  Some smali lines are ignored such as comments, and lines of code which the instrumenter as added.  Such lines can be easily identified because they are of type `SmaliAssemblyInstruction` instead of type `String`.
 
-Limitations:
-* Code inside try/catch blocks is not instrumented.
-* Methods longer than 32767 lines of code are not not instrumented.
+  Limitations:
+  * Code inside try/catch blocks is not instrumented.
+  * Methods longer than 32767 lines of code are not not instrumented.
 
 * **\_do_instrumentation_plugins(self, m, idx)**<br/>
 A private method (denoted in python with a preceding '\_') method that is used by `instrument(self)`
