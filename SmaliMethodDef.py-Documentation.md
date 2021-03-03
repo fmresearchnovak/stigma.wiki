@@ -94,6 +94,17 @@ Like `embed_line()` inserts new smali assembly code into existing method smali a
 * **embed_block_with_replace(self, position, block)**<br/>
 Like `embed_block()` inserts new smali assembly code into existing smali assembly code.  This method inserts an entire block (a list of smali.AssemblyInstruction objects) but it _fully replaces the line in the method at `position`_.
 
+
+* **\*\_frl()**<br/>
+Methods that are incomplete and fundamentally inadequate to fix the register number limit problem described in the paper.  All methods ending in `frl` are deprecated and need to be replaced / re-designed.
+
+* **fix_register_limit_for_line()**<br/>
+Deprecated, see above.
+
+* **fix_register_limit()**<br/>
+Deprecated, see above.
+
+
 * **\_\_repr__(self)**<br/>
 Gives the 'representation' of this smali method, which is a string; the method signature.  Note: the `__repr__` method is automatically invoked if the object is an element of a list and that list is printed.<br/>
 Example: `repr(m) => ".method public leakLoc(Landroid/location/Location;)V"`
