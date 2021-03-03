@@ -29,7 +29,7 @@ There are three "register numbers"
 * **self.reg_number_float** - An integer used to represent the current 'next' register number that can be used.  This value should not be changed by the programmer.  Instead the programmer should use the `make_new_reg` and `free_reg` methods.  See the comment in the code for further details.  These three methods read and edit the .locals directive line of the containing method.
 
 
-* **self.scd** - A reference to the containing <a href="https://github.com/fmresearchnovak/stigma/wiki/SmaliClassDef.py">SmaliClassDef</a>.
+* **self.scd** - A reference to the containing <a href="https://github.com/fmresearchnovak/stigma/wiki/SmaliClassDef.py">SmaliClassDef.py</a>.
 
 * **self.signature** - A reference to the SmaliMethodSignature.  --FIX ME-- Documentation incomplete.
 
