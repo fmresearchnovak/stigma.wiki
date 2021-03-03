@@ -1,5 +1,5 @@
 ## SmaliMethodDef
-An object the represents a smali method definition, which exist inside of a <a href="https://github.com/fmresearchnovak/stigma/wiki/SmaliClassDef.py">SmaliClassDef</a>.  Like Java source code, but more strictly, each `.smali` file contains exactly one class and each class contains some methods.
+An object the represents a smali method definition, which exist inside of a <a href="https://github.com/fmresearchnovak/stigma/wiki/SmaliClassDef.py">SmaliClassDef.py</a>.  Like Java source code, but more strictly, each `.smali` file contains exactly one class and each class contains some methods.
 
 ### Instance Variables
 * **raw_text** - A list of strings representing the smali assembly code instructions that constitute the body of this function.  These are all the smali lines starting from `.method ...` and ending in `... .end method`.  This includes smali opcodes / instructions as well as compiler directives, comments, blank lines etc.
